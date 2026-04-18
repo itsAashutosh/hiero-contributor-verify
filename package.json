@@ -1,0 +1,53 @@
+{
+  "name": "hiero-contributor-verify",
+  "version": "0.1.0",
+  "description": "A GitHub App prototype for verifying contributor identity in Hiero repositories using GPG signatures and Decentralized Identifiers (DIDs)",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "probot run ./dist/app.js",
+    "dev": "ts-node src/app.ts",
+    "test": "jest --coverage",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "hiero",
+    "identity",
+    "verification",
+    "did",
+    "verifiable-credentials",
+    "github-app",
+    "probot",
+    "gpg",
+    "decentralized-identity"
+  ],
+  "author": "Aashutosh Pandey <pandeyaashu0005@gmail.com>",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itsAashutosh/hiero-contributor-verify.git"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "probot": "^14.3.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": ["**/test/**/*.test.ts"],
+    "collectCoverageFrom": ["src/**/*.ts"],
+    "coverageDirectory": "coverage",
+    "transform": {
+      "^.+\\.ts$": ["ts-jest", { "tsconfig": "tsconfig.test.json" }]
+    }
+  }
+}
